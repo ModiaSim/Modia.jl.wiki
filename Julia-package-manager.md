@@ -17,7 +17,7 @@ Note, the Project.toml and Manifest.toml files of a package A are just yet anoth
 ### Using the latest development version of a package A
 
 1. Use git to clone the desired branch (usually `master`) into directory `.julia/dev`. For example, clone package A to `.julia/dev/A`.
-2. Best to change to the `dev` directory. For example: `cd("C:/Users/name/.julia/dev").
+2. Best to change to the `dev` directory. For example: `cd("C:/Users/name/.julia/dev")`.
 3. If `A` is already in the environment, it might be best to first remove it: `]remove A`.
 4. `]dev <full-path-name-of-A>` will make the development version of A available. For example, if A is in directory `C:\Users\name\.julia\dev\A`, then use the command `]dev C:\Users\name\.julia\dev\A`.
 5. Exactly the source code that is present in `.julia\dev\A` will be used in the Julia session. Whenever changes to this source code are made (either directly changing some files, or by switching to another branch), then this modified source code is used in the next Julia session. So, Julia has to be terminated with `exit()`, and then restarted, and then the actual files of `.julia\dev\A` are used.
