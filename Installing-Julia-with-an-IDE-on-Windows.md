@@ -49,3 +49,4 @@ Here is a recommended way how to install Julia on Windows to become quickly oper
 6. Currently (Feb. 22, 2019), there is no satisfactory Julia **plot** package available.
    The best option is to use *PyPlot* (= matplotlib) from Python. The installation is described
    [in this wiki page](https://github.com/ModiaSim/Modia.jl/wiki/Installing-PyPlot-in-a-robust-way).
+   Note, every Python package can be used in Julia via the Julia package [PyCall](https://github.com/JuliaPy/PyCall.jl).
