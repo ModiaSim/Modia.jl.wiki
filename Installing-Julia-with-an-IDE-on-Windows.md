@@ -39,7 +39,7 @@ Here is a recommended way how to install Julia on Windows to become quickly oper
    - Click `Terminal / New Terminal`. A new terminal window appears in the lower part of the window.
      Type `julia` in the terminal. This will start a julia shell (REPL).
    - Click on the first button in the left vertical tool bar to get a directory browser.
-   - Select a file. With **F5**, a julia shell (REPL) is started in the terminal
+   - Select a Julia file. With **<F5>**, a julia shell (REPL) is started in the terminal
      if not yet present and then the command `include("<absolute-path-of-selected-file>")`
      is executed in the REPL.
    - Comparing files: Right click on the first file and select `Select for Compare`. 
