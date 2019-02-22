@@ -19,7 +19,7 @@ Here is a recommended way how to install Julia on Windows to become quickly oper
    at `C:\Users\<user-name>\.julia\config\startup.jl` and adapt the `<path>` variables. 
    Whenever Julia is started, this startup file is executed.\
    This startup-file includes the activation of Julia package `Revise`, which is important
-   for Julia development: Whenever code is changed, Revise() compiles the changed code on-the-fly
+   for Julia development: Whenever code is changed, `Revise` compiles the changed code on-the-fly
    (otherwise, Julia would have to be restarted in order that the code changes become effective).
 
 5. There are several Editors and **IDEs** for Julia. All of them are currently (Feb. 22, 2019)
