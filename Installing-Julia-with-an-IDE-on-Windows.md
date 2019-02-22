@@ -15,7 +15,14 @@ Here is a recommended way how to install Julia on Windows to become quickly oper
 3. Add the Julia installation-directory to the PATH environment variable. Example:\
    `PATH = "D:\<user-name>\programs\Julia-1.1.0\bin"`
 
-4. There are several Editors and IDEs for Julia. All of them are currently (Feb. 22, 2019)
+4. Store the [template startup.jl file](https://github.com/ModiaSim/Modia.jl/wiki/Template-for-startup.jl-file)
+   at `C:\Users\<user-name>\.julia\config\startup.jl` and adapt the `<path>` variables. 
+   Whenever Julia is started, this startup file is executed.\
+   This startup-file includes the activation of Julia package `Revise`, which is important
+   for Julia development: Whenever code is changed, Revise() compiles the changed code on-the-fly
+   (otherwise, Julia would have to be restarted in order that the code changes become effective).
+
+5. There are several Editors and **IDEs** for Julia. All of them are currently (Feb. 22, 2019)
    missing a graphical debugger, so they are not fully satisfactory.
    If you have no strong preference, it is recommended to use *Visual Studio Code*,
    because this is a very fast editor with Julia syntax highlighting, terminal, good workflows,
@@ -39,6 +46,6 @@ Here is a recommended way how to install Julia on Windows to become quickly oper
      Then right click on the second file and select `Compare with Selected`. 
      You get then a nice representation of the difference.
 
-5. Currently (Feb. 22, 2019), there is no satisfactory Julia plot package available.
+6. Currently (Feb. 22, 2019), there is no satisfactory Julia **plot** package available.
    The best option is to use *matplotlib* from Python. The installation is described
    [in this wiki page](https://github.com/ModiaSim/Modia.jl/wiki/Installing-PyPlot-in-a-robust-way).
