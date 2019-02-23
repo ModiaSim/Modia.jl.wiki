@@ -32,7 +32,7 @@ Here is a recommended way how to install Julia on Windows to become quickly oper
    - Start the editor and click `File / Preferences / Color Theme`
      and select a Color Theme (for example: "_Quiet Light_").
    - Click `File / Preferences / Extensions`. In the input field type `julia`. 
-     A `julia 0.11.1` extension is then show. Click on it to install it
+     A `julia 0.11.4` extension is then show. Click on it to install it
      (you can get more information about this extension at https://github.com/JuliaEditorSupport/julia-vscode).
    - Click `File / Preferences / Extensions / Julia` and de-select `Julia: Use Plot Pane`.
      If this is selected, then no plot figure appears when using PyPlot.
