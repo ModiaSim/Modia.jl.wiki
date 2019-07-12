@@ -8,7 +8,7 @@ The  Julia package manager (`Pkg`) is used to install and manage sets of package
   julia = "1.1"
   ```
 
-- A very basic property is that for every Pkg-environment, exactly **one** version of a package is used. For example, if an environment contains two packages A and B, and in the REQUIRE file of package A it is stated that version v1 or later of package C is required and in the REQUIRE file of package B it is stated that version v2 or later of package C is required, and the latest registered version of package C is version v3, then the package manager installs exactly *one version* of C (it could be v1, v2, or v3, or another version). With `]status` the actually used package versions of the default environment are listed.
+- A very basic property is that for every Pkg-environment, exactly **one** version of a package is used. For example, if an environment contains two packages A and B, and in the Manifest.toml file of package A it is stated that version v1 or later of package C is required and in the Manifest.toml file of package B it is stated that version v2 or later of package C is required, and the latest registered version of package C is version v3, then the package manager installs exactly *one version* of C (it could be v1, v2, or v3, or another version). With `]status` the actually used package versions of the default environment are listed.
 Note, the Project.toml and Manifest.toml files of a package A are just yet another environment and whatever is stated in `A/Manifest.toml` is ignored if package A is used in another environment, such as the default environment `v1.0`.
 
 ## Typical work flows
