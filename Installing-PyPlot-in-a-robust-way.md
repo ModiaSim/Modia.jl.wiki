@@ -18,6 +18,6 @@ in the following way:
    Python executable and PyPlot might crash Julia).
 
 4. If you have used a different Python installation before, execute the command
-   `Pkg.build["PyCall"]`, exit Julia and start Julia again.
+   `]build PyCall` (or `using Pkg; Pkg.build("PyCall")`, exit Julia and start Julia again.
 
-5. Install PyPlot via `Pkg.add("PyPlot")`
+5. Install PyPlot via `]add PyPlot` (or `using Pkg; Pkg.add("PyPlot")`)
