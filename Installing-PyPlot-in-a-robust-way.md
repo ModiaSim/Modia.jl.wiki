@@ -7,7 +7,26 @@ in the following way:
    Advantage: very robust;\
    Disadvantage: > 3 GByte memory needed;\
    ModiaMath is based on the Python 3.x version of Matplotlib where some keywords
-   are different to the Python 2.x version.
+   are different to the Python 2.x version.\
+   On **Windows 10**, either provide a `julia_start.bat` file with the following content
+   (and add `<path-to-julia-installation>\bin` to the path environment variable):
+   ```
+   call <path-to-Anaconda3>\Anaconda3\Scripts\activate.bat
+   julia
+   ```
+   and always start julia by calling `julia_start`,\
+   or (my preference), add additionally the following directories to the path environment variable:
+   ```
+   <path-to-Anaconda3>\Anaconda3
+   <path-to-Anaconda3>\Anaconda3\Library\mingw-w64\bin
+   <path-to-Anaconda3>\Anaconda3\Library\usr\bin
+   <path-to-Anaconda3>\Anaconda3\Library\bin
+   <path-to-Anaconda3>\Anaconda3\Scripts
+   <path-to-Anaconda3>\Anaconda3\bin
+   <path-to-Anaconda3>\Anaconda3\condabin
+   ```
+   and start julia by calling `julia`
+  
 
 2. Include the path to the Python executable in your startup file
    (Julia 1.0: `<path-to-user>/.julia/config/startup.jl`):\
